@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Smart Family Finance AI",
+  "description": "Automated family finance manager featuring Gemini AI voice tracking, bank syncing, and shared budgeting for effortless wealth management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
